@@ -1,0 +1,5 @@
+{
+  "name": "Remix: LeoGen AI",
+  "description": "A high-end generative AI platform for creating images with reference capabilities, powered by Gemini 3 Pro Image.",
+  "requestFramePermissions": []
+}
